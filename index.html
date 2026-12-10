@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="images/db.ico" rel="icon" type="image/x-icon" />
+    <title>Website #1</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="head black center-content">
+      <img src= "images/bigHeader.png" class= "clickable1" onclick="carPick()"/>
+    </div>
+    <div class="content dark-grey">
+      <div class="car_garage light-grey">
+        <div class="garage_1 dark-grey">
+          <div class="car black center-content"> 
+            <img src= "images/nsxr.png" class= "clickable1" id="nsx" onclick="changeNSX()"/>
+          </div>
+          <div class="car black center-content">
+            <img src= "images/gtr.png" class= "clickable1" id="gtr"  onclick="changeGTR()"/>
+          </div>
+          <div class="car black center-content">
+            <img src= "images/towTruck.png" class= "clickable1" id="towTruck" onclick="changeAE86()"/>
+          </div>
+        </div>
+        <div class="garage_1 brown">
+          <div class="car black center-content">
+            <img src= "images/rx-7.png" class= "clickable1" id="rx-7"  onclick="changeRX7()"/>
+          </div>
+          <div class="car black center-content">
+            <img src= "images/az1.png" class= "clickable1" id="az-1" onclick="changeAZ1()"/>
+          </div>
+          <div class="car black center-content">
+            <img src= "images/22b.png" class= "clickable1" id="wrx"  onclick="change22B()"/>
+          </div>
+        </div>
+      </div>
+      <div class="car_content dark-grey">
+        <div class="content_row black">
+          <div class="rarity black center-content"> 
+            <p id="rare"></p>
+          </div>
+          <div class="car_image black center-content">
+            <img src="" id="carImage"/>
+          </div>
+          <div class="engine black center-content">
+            <img src="" class= "clickable1" id="engine" onclick=""/>
+          </div>
+        </div>
+        <div class="car_info black center-content">
+          <img src="images/chooseCar.png" id="carInfo"/>
+        </div>
+      </div>
+    </div>
+      
+    </div>
+
+    <audio src="sounds/nsxStart.wav" type="audio/wav" id="nsxStart"></audio>
+    <audio src="sounds/rx7Start.wav" type="audio/wav" id="rx7Start"></audio>
+    <audio src="sounds/gtrStart.wav" type="audio/wav" id="gtrStart"></audio>
+    <audio src="sounds/az1Start.wav" type="audio/wav" id="az1Start"></audio>
+    <audio src="sounds/ae86Start.wav" type="audio/wav" id="ae86Start"></audio>
+    <audio src="sounds/22bStart.wav" type="audio/wav" id="22bStart"></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
