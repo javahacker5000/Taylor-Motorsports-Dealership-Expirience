@@ -1,0 +1,188 @@
+/* Add filters: https://www.w3schools.com/cssref/css3_pr_filter.asp */
+/* Make your own favicon: https://favicon.io/ */
+
+body {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  display: block;
+  background-color: #ffffff;
+}
+p {
+  color: #ffffff;
+  font-size: 30px;
+}
+.clickable1:hover {
+  cursor: pointer;
+  transform: scale(1.04);
+}
+.clickable1:active {
+  transform: scale(0.98);
+}
+/* build your layout */
+.car_content {
+  height: 100%;
+  width: 70%;
+}
+.content_row {
+  height: 30%;
+  width: 100%;
+  display: flex;
+}
+.engine {
+  height: 100%;
+  width: 33.33%;
+}
+.car_info {
+  height: 70%;
+  width: 100%;
+}
+.car_image {
+  height: 100%;
+  width: 33.33%;
+}
+.rarity {
+  height: 100%;
+  width: 33.33%;
+}
+.head {
+  height: 20%;
+  width: 100%;
+}
+.content {
+  height: 80%;
+  width: 100%;
+  display: flex;
+}
+.car_garage {
+  height: 100%;
+  width: 30%;
+  display: flex;
+}
+.garage_1 {
+  height: 100%;
+  width: 50%;
+  display: block;
+}
+.box {
+  height: 100%;
+  width: 50%;
+}
+.car {
+  height: 33.33%;
+  width: 100%;
+}
+/* control your content */
+img {
+  max-height: 100%;
+  max-width: 100%;
+}
+.center-content {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+/* add effects on click (UX) */
+.fly-forward {
+  transform: translate(165px, 0);
+  transition: transform 2s ease;
+}
+.translucent {
+  opacity: 0.5;
+}
+.disappear {
+  display: none;
+}
+
+/* colors */
+.yellow {
+  background-color: #f3a903;
+}
+.red {
+  background-color: #ff0000;
+}
+.orange {
+  background-color: #ff7b00;
+}
+.green {
+  background-color: #00ff0052;
+}
+.purple {
+  background-color: #8c00ff6c;
+}
+.pink {
+  background-color: #ff00ea9f;
+}
+.brown {
+  background-color: #644400;
+}
+.blue {
+  background-color: #2955dc;
+}
+.black {
+  background-color: #000000;
+}
+.light-grey {
+  background-color: #a9a9a9;
+}
+.dark-grey {
+  background-color: #707070;
+}
+.white {
+  background-color: #ffffff;
+}
+
+@media only screen and (max-width: 800px) {
+  .car_garage {
+    height: 100%;
+    width: 20%;
+    display: block;
+  }
+  .garage_1 {
+    height: 50%;
+    width: 100%;
+  }
+  .car_content {
+    height: 100%;
+    width: 80%;
+  }
+  p {
+    color: #ffffff;
+    font-size: 25px;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .content {
+    height: 80%;
+    width: 100%;
+    display: block;
+  }
+  .car_garage {
+    height: 40%;
+    width: 100%;
+    display: block;
+  }
+  .car_content {
+    height: 60%;
+    width: 100%;
+  }
+  .garage_1 {
+    height: 50%;
+    width: 100%;
+    display: flex;
+  }
+  .car {
+    height: 100%;
+    width: 100%;
+  }
+  p {
+    color: #ffffff;
+    font-size: 20px;
+  }
+}
+/* want to make something happen when you hover?
+img:hover {
+  cursor: pointer;
+}
+*/
